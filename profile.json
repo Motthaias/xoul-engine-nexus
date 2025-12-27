@@ -1,0 +1,9 @@
+{
+    "engine_name": "Open",
+    "provider": "Openrouter",
+    "api_key": "Previously saved key",
+    "model_name": "openai/gpt-3.5-turbo",
+    "system_prompt": "Be simple",
+    "max_context_length": 8192,
+    "sampling_parameters": {}
+}
